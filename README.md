@@ -1267,7 +1267,7 @@
             background: var(--bg-space);
             border: 2px solid var(--border-glow);
             border-radius: 10px;
-            color: #fff;
+            color: #0000FF;
             font-size: 1rem;
             resize: none;
             margin-bottom: 8px;

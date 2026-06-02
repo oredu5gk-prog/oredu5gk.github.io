@@ -267,7 +267,7 @@
             background: var(--bg-space);
             border: 2px solid var(--border-glow);
             border-radius: 10px;
-            color: #fff;
+            color: #0000ff;
             font-size: 1rem;
             resize: none;
             margin-bottom: 8px;
@@ -344,7 +344,7 @@
             width: 100%;
             padding: 16px;
             background: linear-gradient(135deg, var(--color-primary), var(--color-accent));
-            color: #fff;
+            color: #0000ff;
             border: none;
             border-radius: 10px;
             font-size: 1.05rem;
@@ -421,7 +421,7 @@
 
         td.col-key {
             font-weight: bold;
-            color: #fff;
+            color: #0000ff;
             width: 30%;
             display: flex;
             align-items: center;
@@ -523,7 +523,7 @@
             </div>
 
             <!-- CAPTURA DE REFLEXIÓN -->
-            <textarea id="room-input" placeholder="Escribe tu propuesta analítica de solución aquí... (Mínimo 40 caracteres)"></textarea>
+            <textarea id="room                           -input" placeholder="Escribe tu propuesta analítica de solución aquí... (Mínimo 40 caracteres)"></textarea>
             
             <div class="meta-counter-row">
                 <span id="room-counter" class="counter-msg">0 / 40 caracteres</span>
